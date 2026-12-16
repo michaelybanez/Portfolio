@@ -97,9 +97,9 @@ const DB = {
       image: './images/cs-ai-01.png',
       cardImages: ['./images/cs-ai-02.png', './images/cs-ai-01.png', './images/cs-ai-04.png'],
       galleryImages: [
-        // { image: './images/cs-ai-01.png', title: 'A specification read against a design' },
-        // { image: './images/cs-ai-02.png', title: 'Generated Figma script, and the design system it was written against' },
-        // { image: './images/cs-ai-04.png', title: 'The generated output, before and after I corrected it by hand' },
+        { image: './images/cs-ai-01.png', title: 'A specification read against a design' },
+        { image: './images/cs-ai-02.png', title: 'Generated Figma script, and the design system it was written against' },
+        { image: './images/cs-ai-04.png', title: 'The generated output, before and after I corrected it by hand' },
       ],
       overview: 'How AI sits inside my work across projects. It reads specifications against my designs and finds the gaps. It writes build scripts for a design system that already exists. It does not decide anything. This is a process case study rather than a single client project, and the screens are rebuilt the same way as the others, with all client data replaced, because the work behind them ran on projects under NDA.',
       problem: {
