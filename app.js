@@ -136,7 +136,7 @@
     const outcomeHTML = renderBulletList(cs.outcome, 'bg-green-400');
 
     const galleryHTML = cs.galleryImages.map(({ image, title }) => `
-      <figure class="space-y-3">
+      <figure class="space-y-2">
         <figcaption class="text-sm font-medium text-neutral-600">${title}</figcaption>
         <img src="${image}" alt="${title}" class="w-full h-auto rounded-xl bg-neutral-100 border" loading="lazy" decoding="async" />
       </figure>
